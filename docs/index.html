@@ -10,6 +10,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/icon.png">
   <link rel="apple-touch-icon" href="assets/images/monogram.png">
   <link rel="preload" as="font" href="assets/fonts/cormorant-garamond-latin-400-normal.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/cormorant-garamond-latin-400-italic.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body class="home">
@@ -30,7 +31,13 @@
           inquire <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M4 4h16v16"/></svg>
         </a>
       </div>
-      <img class="living" src="assets/images/living.webp" width="1920" height="1080" fetchpriority="high"
+      <img class="living" src="assets/images/living.webp"
+           srcset="assets/images/living-750.webp 750w,
+                   assets/images/living-1000.webp 1000w,
+                   assets/images/living-1500.webp 1500w,
+                   assets/images/living.webp 1920w"
+           sizes="(max-width: 44rem) 126vw, (max-width: 56rem) 88vw, min(84vw, 70rem)"
+           width="1920" height="1080" fetchpriority="high"
            alt="A sunlit living and dining room with a pale sofa, black dining chairs and a potted palm.">
 
       <div class="studio">
@@ -38,7 +45,13 @@
           <p class="statement">Attic is a design firm that specializes in the transformation of spaces.</p>
           <a class="action" href="about/">about attic <svg viewBox="0 0 32 24" aria-hidden="true"><path d="m20 3 9 9-9 9M29 12H1"/></svg></a>
         </div>
-        <img src="assets/images/bedroom.webp" width="1920" height="1080" loading="lazy"
+        <img src="assets/images/bedroom.webp"
+             srcset="assets/images/bedroom-750.webp 750w,
+                     assets/images/bedroom-1000.webp 1000w,
+                     assets/images/bedroom-1500.webp 1500w,
+                     assets/images/bedroom.webp 1920w"
+             sizes="(max-width: 44rem) 108vw, (max-width: 56rem) 60vw, min(52vw, 44rem)"
+             width="1920" height="1080" loading="lazy"
              alt="A bedroom with twin pendant lights, a gray upholstered headboard and a curved black bench.">
       </div>
     </div>

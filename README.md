@@ -13,6 +13,8 @@ A three-page interior design portfolio built with HTML and CSS. The site serves 
 | Contact | [docs/contact/index.html](docs/contact/index.html) |
 | Colors, typography and layout | [docs/assets/site.css](docs/assets/site.css) |
 
+Each room has a full-size WebP and three smaller exports in `docs/assets/images/`. When replacing a rendering, update all four sizes or revise its `srcset` on both pages that use it.
+
 The header and footer appear in all three files. When changing the studio email address, update the inquiry links in each file. Keep navigation and asset paths relative so the same pages work under a project path or a custom domain. The original `/home` address redirects to the homepage.
 
 ## Preview and publish
